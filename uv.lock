@@ -4,12 +4,12 @@ requires-python = ">=3.14"
 
 [[package]]
 name = "dbt"
-version = "2.0.11"
+version = "2.0.14"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "mashumaro", extra = ["msgpack"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/30/85/9c3f3ee2f58a182b89dd1c308af5f10634fe81645c9c0d35aa10338baa4a/dbt-2.0.11.tar.gz", hash = "sha256:8e8ce5d08237137667b24f9a1331a9a480b9c6b41f76c0bfe223ec1106a36371", size = 3291, upload-time = "2026-11-03T20:27:01.627Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b9/2e/075512fb72ce59e1d7cb58ecd7d3308536112af516c581cd081621afd453/dbt-2.0.14.tar.gz", hash = "sha256:80f20bc6db0a46883d6cefd6b51c99633528e3acb14b4707c148c39b9b429883", size = 3337, upload-time = "2026-12-02T07:43:41.244Z" }
 
 [[package]]
 name = "mashumaro"

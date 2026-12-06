@@ -1,9 +1,9 @@
 """Download the course dataset (raw job postings + skills) into data/raw/.
 
-Students: run this ONCE, from your repo root (the folder with pyproject.toml):
+this should be run ONCE, from your repo root (the folder with pyproject.toml):
 
     mkdir -p scripts
-    curl -sL -o scripts/download_data.py https://raw.githubusercontent.com/lukebarousse/dbt_Analytics_Engineering_Course/main/project_1/scripts/download_data.py
+    curl -sL -o scripts/download_data.py https://raw.githubusercontent.com/sanzeshstha/pipelines_project/refs/heads/master/scripts/download_data.py
     python scripts/download_data.py
 
 Run it FROM THE REPO ROOT, not from inside scripts/ — files land in data/raw/
@@ -15,8 +15,8 @@ already have. If `python` isn't found, your environment isn't activated;
 import urllib.request
 from pathlib import Path
 
-REPO = "lukebarousse/dbt_Analytics_Engineering_Course"
-TAG = "dataset-v1"
+REPO = "sanzeshstha/pipelines_project"
+TAG = "datasets"
 BASE = f"https://github.com/{REPO}/releases/download/{TAG}"
 
 MONTHS = [
