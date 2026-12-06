@@ -15,7 +15,7 @@ A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republi
 | **dbt pipeline** | sources → cleaned model → insight marts | [`data_analytics/models/`](data_analytics/models/) |
 | **Data tests** | `unique` / `not_null` on every mart grain | [`schema.yml`](data_analytics/models/schema.yml) |
 | **Hosted dbt docs** | lineage, descriptions, column tests | [Live docs site](https://sanjeshshrestha.com.np/pipelines_project/) |
-| **Public CI** | build + test + publish on every push | [Actions workflow](https://raw.githubusercontent.com/sanzeshstha/pipelines_project/refs/heads/master/.github/workflows/dbt_build.yml) |
+| **Public CI** | build + test + publish on every push | [Actions workflow](https://github.com/sanzeshstha/pipelines_project/actions/workflows/dbt_build.yml) |
 | **Environments** | local `dev` vs CI `prod` targets | [`ci/profiles.yml`](CI/profiles.yml) |
 | **Published warehouse** | one `ATTACH`, queryable by anyone | [Query it](https://github.com/sanzeshstha/pipelines_project/releases/download/warehouse/prod.duckdb) |
 
