@@ -12,9 +12,9 @@ A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republi
 
 | What I Built | How I Implemented | Where to Look |
 | --- | --- | --- |
-| **dbt pipeline** | sources → cleaned model → insight marts | [`analytics/models/`](data_analytics/models/) |
+| **dbt pipeline** | sources → cleaned model → insight marts | [`data_analytics/models/`](data_analytics/models/) |
 | **Data tests** | `unique` / `not_null` on every mart grain | [`schema.yml`](data_analytics/models/schema.yml) |
-| **Hosted dbt docs** | lineage, descriptions, column tests | [Live docs site]() |
+| **Hosted dbt docs** | lineage, descriptions, column tests | [Live docs site](https://sanjeshshrestha.com.np/pipelines_project/) |
 | **Public CI** | build + test + publish on every push | [Actions workflow](https://raw.githubusercontent.com/sanzeshstha/pipelines_project/refs/heads/master/.github/workflows/dbt_build.yml) |
 | **Environments** | local `dev` vs CI `prod` targets | [`ci/profiles.yml`](CI/profiles.yml) |
 | **Published warehouse** | one `ATTACH`, queryable by anyone | [Query it](https://github.com/sanzeshstha/pipelines_project/releases/download/warehouse/prod.duckdb) |
@@ -31,10 +31,10 @@ And the dbt features doing the work:
 
 | dbt Feature | How I Used It |
 | --- | --- |
-| Declared sources (no hardcoded paths in SQL) | [`sources.yml`](analytics/models/sources.yml) + `source('raw', 'job_postings')` |
+| Declared sources (no hardcoded paths in SQL) | [`sources.yml`](data_analytics/models/sources.yml) + `source('raw', 'job_postings')` |
 | Model dependencies | `ref()` everywhere downstream; dbt resolves order and parallelism |
 | Materializations | project default `table`; staging override to `view` |
-| Data tests | `unique` / `not_null` on mart grains in [`schema.yml`](analytics/models/schema.yml) |
+| Data tests | `unique` / `not_null` on mart grains in [`schema.yml`](data_analytics/models/schema.yml) |
 | Environments | local `dev` vs CI `prod` targets ([`ci/profiles.yml`](ci/profiles.yml)) |
 
 `dbt build` compiles SQL, materializes models, and fails the run if any test fails — same command locally and in CI.
@@ -84,7 +84,7 @@ SELECT * FROM monthly_summary;
 
 Docs are generated with `dbt docs generate` and published to GitHub Pages:
 
-**→ [DBT-DuckDB pipeline docs](https://lukebarousse.github.io/dbt_Analytics_Engineering_Course/project1/)**
+**→ [DBT-DuckDB pipeline docs](http://sanjeshshrestha.com.np/pipelines_project/)**
 
 The site shows:
 
