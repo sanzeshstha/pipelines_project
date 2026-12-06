@@ -48,7 +48,7 @@ GitHub Actions runs the whole pipeline — no laptop required: [`.github/workflo
 | Trigger | What happens |
 | --- | --- |
 | Push to `main` | Full rebuild |
-| Weekly (Monday) | Scheduled rebuild — pipeline stays fresh |
+| Weekly (Friday) | Scheduled rebuild — pipeline stays fresh |
 | Manual (`workflow_dispatch`) | Run button in the Actions UI |
 
 On each run, Actions:
@@ -82,7 +82,7 @@ SELECT * FROM monthly_summary;
 
 ## 📖 Docs
 
-Docs are generated with `dbt docs generate` and published to GitHub Pages:
+Docs are generated with `dbt docs generate`:
 
 **→ [DBT-DuckDB pipeline docs](http://sanjeshshrestha.com.np/pipelines_project/)**
 
@@ -99,7 +99,7 @@ The site shows:
 ```bash
 uv sync
 uv run python scripts/download_data.py
-cd analytics && uv run dbt build
+cd data_analytics && uv run dbt build
 ```
 
 Optional docs locally:
