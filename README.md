@@ -6,7 +6,7 @@ A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republi
 
 - Models the raw postings into tested, documented insight marts
 - Publishes the docs site and the finished warehouse — open to anyone, no credentials
-- Runs itself on GitHub Actions: every push and every Monday
+- Runs itself on GitHub Actions: every push and every Friday
 
 > This pipeline is built and run locally, DuckDB as the warehouse, GitHub Actions as the scheduler.
 
