@@ -2,7 +2,7 @@
 
 ![dbt pipeline diagram](imgs/dbt_duckdb_pipeline.png)
 
-A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republished automatically on every push and run every Monday.
+A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republished automatically on every push and run every Friday.
 
 - Models the raw postings into tested, documented insight marts
 - Publishes the docs site and the finished warehouse — open to anyone, no credentials
